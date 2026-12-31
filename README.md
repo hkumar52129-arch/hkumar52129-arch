@@ -1,16 +1,31 @@
-## Hi there 👋
 
-<!--
-**hkumar52129-arch/hkumar52129-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Profile Banner](./banner.png)
 
-Here are some ideas to get you started:
+## Hey, I'm Harish Kumar 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+MCA student exploring Cloud Computing, DevOps,
+Linux and AI-powered automation.
+
+Interested in building systems that are reliable,
+scalable and intelligent.
+
+### What I build
+
+| Project | Description |
+|---|---|
+| AI-Assisted Grading | Intelligent handwritten answer evaluation |
+| Partha Carvingz | Full-stack e-commerce platform |
+| PhysOps AI | Intelligent server monitoring and automation |
+| Inventory & Billing | Stock management and billing system |
+
+### Currently exploring
+
+- Linux & Shell Scripting
+- Docker & Kubernetes
+- AWS Cloud
+- CI/CD Pipelines
+- AI Agents & Local LLMs
+
+### Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/harish-kumar-t-03424932a/)
